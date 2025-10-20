@@ -31,26 +31,26 @@ export default function Contact() {
   ];
 
   return (
-    <section id="contact" className="py-24 bg-white">
+    <section id="contact" className="py-24 bg-white dark:bg-slate-900">
       <div className="max-w-[1920px] mx-auto px-[300px]">
         <div className="flex gap-20">
           {/* Left: Contact Info */}
           <div className="flex-shrink-0 w-[481px]">
-            <h2 className="text-[38px] font-semibold leading-[50px] text-gray-900 mb-8">
+            <h2 className="text-[38px] font-semibold leading-[50px] text-gray-900 dark:text-white mb-8">
               Let's discuss your Project
             </h2>
-            <p className="text-base text-gray-600 mb-12">
+            <p className="text-base text-gray-600 dark:text-gray-300 mb-12">
               There are many variations of passages of Lorem Ipsu available. but the majority have suffered alte.
             </p>
 
             {/* Contact Cards */}
             <div className="space-y-6 mb-12">
               {contactInfo.map((info, index) => (
-                <div key={index} className="flex items-start gap-4 p-6 bg-gray-50 rounded-xl">
+                <div key={index} className="flex items-start gap-4 p-6 bg-gray-50 dark:bg-gray-800 rounded-xl">
                   <span className="text-3xl">{info.icon}</span>
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-900 mb-1">{info.title}</h3>
-                    <p className="text-base text-gray-600">{info.content}</p>
+                    <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-1">{info.title}</h3>
+                    <p className="text-base text-gray-600 dark:text-gray-300">{info.content}</p>
                   </div>
                 </div>
               ))}
@@ -61,9 +61,9 @@ export default function Contact() {
               {["F", "T", "L", "G", "I"].map((social, index) => (
                 <div
                   key={index}
-                  className="w-12 h-12 rounded-full bg-gray-100 hover:bg-primary-500 hover:text-white transition-colors flex items-center justify-center cursor-pointer"
+                  className="w-12 h-12 rounded-full bg-gray-100 dark:bg-gray-800 hover:bg-primary-500 dark:hover:bg-primary-500 hover:text-white transition-colors flex items-center justify-center cursor-pointer"
                 >
-                  <span className="font-medium">{social}</span>
+                  <span className="font-medium dark:text-gray-300">{social}</span>
                 </div>
               ))}
             </div>
@@ -71,7 +71,7 @@ export default function Contact() {
 
           {/* Right: Contact Form */}
           <div className="flex-1">
-            <p className="text-base text-gray-600 mb-8">
+            <p className="text-base text-gray-600 dark:text-gray-300 mb-8">
               There are many variations of passages of Lorem Ipsu available, but the majority have suffered alte.
             </p>
 
@@ -84,7 +84,7 @@ export default function Contact() {
                   value={formData.name}
                   onChange={handleChange}
                   placeholder="Name*"
-                  className="w-full bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="w-full bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                   required
                 />
               </div>
@@ -97,7 +97,7 @@ export default function Contact() {
                   value={formData.email}
                   onChange={handleChange}
                   placeholder="Email*"
-                  className="w-full bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="w-full bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                   required
                 />
               </div>
@@ -110,7 +110,7 @@ export default function Contact() {
                   value={formData.location}
                   onChange={handleChange}
                   placeholder="Location"
-                  className="w-full bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="w-full bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                 />
               </div>
 
@@ -122,7 +122,7 @@ export default function Contact() {
                   value={formData.budget}
                   onChange={handleChange}
                   placeholder="Budget*"
-                  className="flex-1 bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="flex-1 bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                   required
                 />
                 <input
@@ -131,7 +131,7 @@ export default function Contact() {
                   value={formData.subject}
                   onChange={handleChange}
                   placeholder="Subject*"
-                  className="flex-1 bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="flex-1 bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                   required
                 />
               </div>
@@ -144,7 +144,7 @@ export default function Contact() {
                   value={formData.message}
                   onChange={handleChange}
                   placeholder="Message*"
-                  className="w-full bg-transparent border-b border-gray-300 pb-3 text-base text-gray-900 placeholder-gray-500 focus:outline-none focus:border-primary-500 transition-colors"
+                  className="w-full bg-transparent border-b border-gray-300 dark:border-gray-600 pb-3 text-base text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none focus:border-primary-500 transition-colors"
                   required
                 />
               </div>

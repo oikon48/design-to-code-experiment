@@ -9,14 +9,14 @@ export default function Portfolio() {
   ];
 
   return (
-    <section id="portfolio" className="py-24 bg-gray-50">
+    <section id="portfolio" className="py-24 bg-gray-50 dark:bg-gray-800">
       <div className="max-w-[1920px] mx-auto px-[300px]">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-[48px] font-semibold leading-[56px] text-gray-900 mb-5">
+          <h2 className="text-[48px] font-semibold leading-[56px] text-gray-900 dark:text-white mb-5">
             Portfolio
           </h2>
-          <p className="text-lg text-gray-600 max-w-[577px] mx-auto">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-[577px] mx-auto">
             There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.
           </p>
         </div>
@@ -26,10 +26,10 @@ export default function Portfolio() {
           {projects.map((project, index) => (
             <div
               key={index}
-              className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-100 to-orange-100 aspect-[424/476] cursor-pointer"
+              className="group relative overflow-hidden rounded-2xl bg-gradient-to-br from-purple-100 to-orange-100 dark:from-purple-900/30 dark:to-orange-900/30 aspect-[424/476] cursor-pointer"
             >
-              <div className="w-full h-full bg-gray-200 flex items-center justify-center">
-                <span className="text-gray-400">Project {index + 1}</span>
+              <div className="w-full h-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center">
+                <span className="text-gray-400 dark:text-gray-500">Project {index + 1}</span>
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                 <div className="absolute bottom-0 left-0 right-0 p-8 text-white transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">

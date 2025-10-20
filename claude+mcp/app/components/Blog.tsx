@@ -27,14 +27,14 @@ export default function Blog() {
   ];
 
   return (
-    <section id="blog" className="py-24 bg-white">
+    <section id="blog" className="py-24 bg-white dark:bg-slate-900">
       <div className="max-w-[1920px] mx-auto px-[300px]">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-[48px] font-semibold leading-[56px] text-gray-900 mb-5">
+          <h2 className="text-[48px] font-semibold leading-[56px] text-gray-900 dark:text-white mb-5">
             Blog
           </h2>
-          <p className="text-lg text-gray-600 max-w-[540px] mx-auto">
+          <p className="text-lg text-gray-600 dark:text-gray-300 max-w-[540px] mx-auto">
             There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.
           </p>
         </div>
@@ -46,17 +46,17 @@ export default function Blog() {
               key={index}
               className="group cursor-pointer"
             >
-              <div className="aspect-[312/200] bg-gradient-to-br from-purple-100 to-orange-100 rounded-2xl mb-4 overflow-hidden">
-                <div className="w-full h-full bg-gray-200 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                  <span className="text-gray-400">Blog {index + 1}</span>
+              <div className="aspect-[312/200] bg-gradient-to-br from-purple-100 to-orange-100 dark:from-purple-900/30 dark:to-orange-900/30 rounded-2xl mb-4 overflow-hidden">
+                <div className="w-full h-full bg-gray-200 dark:bg-gray-700 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                  <span className="text-gray-400 dark:text-gray-500">Blog {index + 1}</span>
                 </div>
               </div>
               <div className="space-y-2">
                 <p className="text-sm text-primary-500 font-medium">{blog.date} • {blog.category}</p>
-                <h3 className="text-xl font-semibold text-gray-900 group-hover:text-primary-500 transition-colors">
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-white group-hover:text-primary-500 transition-colors">
                   {blog.title}
                 </h3>
-                <p className="text-base text-gray-600">{blog.excerpt}</p>
+                <p className="text-base text-gray-600 dark:text-gray-300">{blog.excerpt}</p>
               </div>
             </div>
           ))}
@@ -65,8 +65,8 @@ export default function Blog() {
         {/* Pagination */}
         <div className="flex justify-center gap-2">
           <div className="w-2 h-2 bg-primary-500 rounded-full"></div>
-          <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
-          <div className="w-2 h-2 bg-gray-300 rounded-full"></div>
+          <div className="w-2 h-2 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
+          <div className="w-2 h-2 bg-gray-300 dark:bg-gray-600 rounded-full"></div>
         </div>
       </div>
     </section>

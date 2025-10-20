@@ -12,13 +12,13 @@ export default function Stats() {
           {stats.map((stat, index) => (
             <div key={index} className="flex items-start gap-6">
               {index > 0 && (
-                <div className="h-[106px] w-px bg-gray-300 -ml-6"></div>
+                <div className="h-[106px] w-px bg-gray-300 dark:bg-gray-700 -ml-6"></div>
               )}
               <div className="text-center pt-4">
-                <h3 className="text-[40px] font-semibold leading-10 text-gray-900 mb-3">
+                <h3 className="text-[40px] font-semibold leading-10 text-gray-900 dark:text-white mb-3">
                   {stat.value}
                 </h3>
-                <p className="text-base text-gray-600">{stat.label}</p>
+                <p className="text-base text-gray-600 dark:text-gray-300">{stat.label}</p>
               </div>
             </div>
           ))}
